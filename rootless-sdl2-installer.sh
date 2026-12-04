@@ -1,7 +1,7 @@
 
 #!/usr/bin/env bash
 
-set -euo pipefail
+# set -euo pipefail
 
 # Installation configuration
 VERSION="2.32.10"
