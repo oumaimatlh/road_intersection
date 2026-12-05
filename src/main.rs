@@ -15,8 +15,8 @@ async fn main() {
 
 fn conf_wind() -> Conf {
     Conf {
-        window_height: 550,
-        window_width: 650,
+        window_height: 700,
+        window_width: 700,
         window_resizable: false,
         ..Default::default()
     }
