@@ -1,13 +1,15 @@
 mod road;
 
 use macroquad::prelude::*;
-use road::draw_roads;
+use road::*;
 
 #[macroquad::main(conf_wind)]
 async fn main() {
     loop {
         clear_background(BLACK);
-        draw_roads(); //Draw road
+        draw_roads();
+
+        
 
         next_frame().await;
     }
